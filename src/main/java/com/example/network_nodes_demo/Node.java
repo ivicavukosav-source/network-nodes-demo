@@ -1,5 +1,7 @@
 package com.example.network_nodes_demo;
 
+// u browser upiši  http://localhost:8080/nodes i provjeri otvara li sva tri noda
+
 public class Node {
     private Long id;
     private String name;
